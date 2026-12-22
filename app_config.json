@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "configVersion": 17,
-  "updatedAt": "2026-12-22T18:11:17.087Z",
-  "updateRequired": true,
+  "configVersion": 18,
+  "updatedAt": "2026-12-22T18:24:38.097Z",
+  "updateRequired": false,
   "updateSummary": [
-    "Novo produto adicionado",
-    "Produto removido",
-    "Banner adicionado",
-    "Aviso atualizado"
+    "Aviso atualizado",
+    "Home: Marcas em destaque alteradas",
+    "Marcas: 7 novas marcas criadas",
+    "Categorias: 8 novas categorias criadas"
   ],
   "store": {
     "name": "BigwaveStore",
@@ -11240,6 +11240,182 @@
     "newArrivals": [],
     "promotions": []
   },
+  "home": {
+    "heroBanner": {
+      "enabled": false,
+      "title": "",
+      "subtitle": "",
+      "imageUrl": "",
+      "actionType": "none",
+      "actionValue": ""
+    },
+    "featuredBrandIds": [
+      "arena",
+      "barbour",
+      "carhartt",
+      "tenaz",
+      "gant",
+      "new-balance",
+      "rip-curl"
+    ],
+    "promotionProductIds": [],
+    "newProductIds": [],
+    "forYouProductIds": []
+  },
+  "brands": [
+    {
+      "id": "arena",
+      "name": "Arena",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Arena_%28Unternehmen%29_logo.svg/512px-Arena_%28Unternehmen%29_logo.svg.png",
+      "coverImageUrl": "https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=900&q=80",
+      "subtitle": "Performance na agua",
+      "productIds": [],
+      "enabled": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "barbour",
+      "name": "Barbour",
+      "logoUrl": "",
+      "coverImageUrl": "https://images.unsplash.com/photo-1520975958225-5f5f6f6f3f63?auto=format&fit=crop&w=900&q=80",
+      "subtitle": "Heranca britanica",
+      "productIds": [],
+      "enabled": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "carhartt",
+      "name": "Carhartt",
+      "logoUrl": "",
+      "coverImageUrl": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=80",
+      "subtitle": "Icone de rua",
+      "productIds": [],
+      "enabled": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "tenaz",
+      "name": "Tenaz",
+      "logoUrl": "",
+      "coverImageUrl": "https://bigwavestore.com/image/catalog/TENAZ/V26-OLHAMAR3.0PW-Wild-Gold.jpg",
+      "subtitle": "Atitude sem limites",
+      "productIds": [],
+      "enabled": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "gant",
+      "name": "Gant",
+      "logoUrl": "",
+      "coverImageUrl": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=900&q=80",
+      "subtitle": "Classicos intemporais",
+      "productIds": [],
+      "enabled": true,
+      "sortOrder": 5
+    },
+    {
+      "id": "new-balance",
+      "name": "New Balance",
+      "logoUrl": "",
+      "coverImageUrl": "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=900&q=80",
+      "subtitle": "Movimento e identidade",
+      "productIds": [],
+      "enabled": true,
+      "sortOrder": 6
+    },
+    {
+      "id": "rip-curl",
+      "name": "Rip Curl",
+      "logoUrl": "",
+      "coverImageUrl": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=900&q=80",
+      "subtitle": "Nascida no mar",
+      "productIds": [],
+      "enabled": true,
+      "sortOrder": 7
+    }
+  ],
+  "categories": [
+    {
+      "id": "homem",
+      "name": "Homem",
+      "imageUrl": "",
+      "productIds": [],
+      "sortOrder": 1,
+      "enabled": true,
+      "description": "",
+      "path": "homem"
+    },
+    {
+      "id": "mulher",
+      "name": "Mulher",
+      "imageUrl": "",
+      "productIds": [],
+      "sortOrder": 2,
+      "enabled": true,
+      "description": "",
+      "path": "mulher"
+    },
+    {
+      "id": "crianca",
+      "name": "Crianca",
+      "imageUrl": "",
+      "productIds": [],
+      "sortOrder": 3,
+      "enabled": true,
+      "description": "",
+      "path": "crianca"
+    },
+    {
+      "id": "calcado",
+      "name": "Calcado",
+      "imageUrl": "",
+      "productIds": [],
+      "sortOrder": 4,
+      "enabled": true,
+      "description": "",
+      "path": "index.php?route=product/category&path=62"
+    },
+    {
+      "id": "surf",
+      "name": "Surf",
+      "imageUrl": "",
+      "productIds": [],
+      "sortOrder": 5,
+      "enabled": true,
+      "description": "",
+      "path": "surf"
+    },
+    {
+      "id": "skate",
+      "name": "Skate",
+      "imageUrl": "",
+      "productIds": [],
+      "sortOrder": 6,
+      "enabled": true,
+      "description": "",
+      "path": "skate"
+    },
+    {
+      "id": "acessorios",
+      "name": "Acessorios",
+      "imageUrl": "",
+      "productIds": [],
+      "sortOrder": 7,
+      "enabled": true,
+      "description": "",
+      "path": "acessorios"
+    },
+    {
+      "id": "natacao",
+      "name": "Natacao",
+      "imageUrl": "",
+      "productIds": [],
+      "sortOrder": 8,
+      "enabled": true,
+      "description": "",
+      "path": "natacao"
+    }
+  ],
   "banners": [
     {
       "id": "banner_default_1",
@@ -11302,19 +11478,7 @@
       "order": 5
     }
   ],
-  "announcements": [
-    {
-      "id": "ann_1797963074645",
-      "text": "i lile bananas",
-      "backgroundColor": "#E63946",
-      "textColor": "#FFFFFF",
-      "icon": "campaign",
-      "link": "",
-      "enabled": true,
-      "startAt": "",
-      "endAt": ""
-    }
-  ],
+  "announcements": [],
   "settings": {
     "notificationCampaignsEnabled": true
   }

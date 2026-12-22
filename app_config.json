@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "configVersion": 15,
-  "updatedAt": "2026-12-22T14:55:32.513Z",
-  "updateRequired": true,
+  "configVersion": 16,
+  "updatedAt": "2026-12-22T15:36:30.482Z",
+  "updateRequired": false,
   "updateSummary": [
-    "Produto removido",
-    "Banner removido"
+    "Configuração atualizada"
   ],
   "store": {
     "name": "BigwaveStore",

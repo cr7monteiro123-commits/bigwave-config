@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "configVersion": 3,
-  "updatedAt": "2026-12-22T12:23:48.511Z",
+  "configVersion": 4,
+  "updatedAt": "2026-12-22T12:26:11.761Z",
   "store": {
     "name": "BigwaveStore",
     "url": "https://bigwavestore.com/",
@@ -12,18 +12,18 @@
     "maintenanceMode": false
   },
   "theme": {
-    "primaryColor": "#111111",
-    "secondaryColor": "#0284C7",
-    "accentColor": "#E63946",
-    "backgroundColor": "#FFFFFF",
-    "cardColor": "#F5F5F5",
-    "buttonColor": "#111111",
-    "textColor": "#111111",
-    "priceColor": "#111111",
-    "promoPriceColor": "#E63946",
-    "badgeColor": "#E63946",
-    "topBarColor": "#FFFFFF",
-    "navigationColor": "#FFFFFF",
+    "primaryColor": "#14532D",
+    "secondaryColor": "#B91C1C",
+    "accentColor": "#D97706",
+    "backgroundColor": "#FFFBEB",
+    "cardColor": "#FEF3C7",
+    "buttonColor": "#14532D",
+    "textColor": "#1C1917",
+    "priceColor": "#14532D",
+    "promoPriceColor": "#B91C1C",
+    "badgeColor": "#B91C1C",
+    "topBarColor": "#14532D",
+    "navigationColor": "#FFFBEB",
     "mode": "light",
     "cornerRadiusDp": 14,
     "cardShadow": false,
@@ -33,7 +33,7 @@
     "imageAspectRatio": "3:4",
     "showPromoBadge": true,
     "typographyStyle": "bigwave",
-    "presetName": "Bigwave Original"
+    "presetName": "Natal"
   },
   "sections": [
     {

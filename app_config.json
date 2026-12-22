@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "configVersion": 14,
-  "updatedAt": "2026-12-22T14:42:53.765Z",
+  "configVersion": 15,
+  "updatedAt": "2026-12-22T14:55:32.513Z",
   "updateRequired": true,
   "updateSummary": [
-    "Novo produto adicionado"
+    "Produto removido",
+    "Banner removido"
   ],
   "store": {
     "name": "BigwaveStore",
@@ -11229,62 +11230,9 @@
       "visible": true,
       "status": "active",
       "updatedAt": ""
-    },
-    {
-      "id": 10389,
-      "openCartId": null,
-      "name": "carhartt nike",
-      "brand": "carhartt",
-      "category": "sapatinhas",
-      "subcategory": "tenis",
-      "description": "aidjjsis",
-      "originalPrice": 1500,
-      "promoPrice": 300,
-      "discountPercent": 20,
-      "sku": "",
-      "productCode": "",
-      "imageUrl": "https://www.google.com/aclk?sa=L&ai=DChsSEwiu99C_n-eYAxV3f0ECHcwiDpMYACICCAEQFxoCd3M&ae=1&co=1&ase=2&gclid=Cj0KCQiA3KjZBhDWARIsAKJESt-azrvV3rywmCa_T1hzMAdKWoAZoVftyBlLLyOlt7xHY5iK_m4QIWcaApulEALw_wcB&sph=&ei=FIwqa7alHeKrkdUPiavqIA&cid=CAASlwHkaMJLzehSRdyq7V7kiEci9CeJBDxJxZ6_pi7es5rw54vYRj18_xivLuw7hJKkvcTiFI2mSOjbCABuiJUer8y7vkPTddmjzK6lImL0PTKjf0XF0LXXB59WpHsjOeIbao3j3CQoxmvUtXn8vNa6a3iZ-kS2nqW-LBXH3ZEDixOpxE-PaTm01gcRuKaqahPzh4djhmy8hJ59&cce=2&category=acrcp_v1_34&sig=AOD64_3gkOXxeThak5YxopTclTvnqnEc7Q&ctype=5&q=&nis=4&sqi=2&ved=2ahUKEwi2_82_n-eYAxXiVaQEHYmVGgQQwg8oAHoECAwQDA&adurl=https://www.elcorteingles.pt/desporto/A49234803-sapatilhas-casual-de-homem-air-force-1-07/%3FparentCategoryId%3D5007.20741823024%26ref%3D001017731202531095%26feed%3Dtrue%26utm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3DAO-PPC-Desporto-Marcas-SH%26gad_source%3D1%26gad_campaignid%3D23949660642%26gbraid%3D0AAAAADdI0EIDPSKBhudbQtWcOSeTTMsZM%26gclid%3DCj0KCQiA3KjZBhDWARIsAKJESt-azrvV3rywmCa_T1hzMAdKWoAZoVftyBlLLyOlt7xHY5iK_m4QIWcaApulEALw_wcB",
-      "gallery": [],
-      "sizes": [
-        "40",
-        "41"
-      ],
-      "colors": [],
-      "variants": [],
-      "stockMode": "auto_opencart",
-      "officialStock": null,
-      "manualStock": null,
-      "visible": true,
-      "status": "active",
-      "updatedAt": "2026-12-22T14:42:44.149Z"
     }
   ],
-  "banners": [
-    {
-      "id": "banner_1797950282893",
-      "title": "y",
-      "subtitle": "",
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL0mURUTsLjxw1p_duGvE5WreaUFtgoHvZSx53IGaDJnuRjmw5qDip2GmfapL2D1CuTRQLJHFgrnWs4K5YI9z8vSZruHYp5r6jaGImwKaO&s=10",
-      "targetUrl": "",
-      "buttonText": "",
-      "startAt": "",
-      "endAt": "",
-      "enabled": false,
-      "order": 0
-    },
-    {
-      "id": "banner_1797950429782",
-      "title": "y (cópia)",
-      "subtitle": "",
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL0mURUTsLjxw1p_duGvE5WreaUFtgoHvZSx53IGaDJnuRjmw5qDip2GmfapL2D1CuTRQLJHFgrnWs4K5YI9z8vSZruHYp5r6jaGImwKaO&s=10",
-      "targetUrl": "",
-      "buttonText": "",
-      "startAt": "",
-      "endAt": "",
-      "enabled": false,
-      "order": 1
-    }
-  ],
+  "banners": [],
   "announcements": [],
   "settings": {
     "notificationCampaignsEnabled": true

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "configVersion": 9,
-  "updatedAt": "2026-12-22T12:28:27.672Z",
+  "configVersion": 10,
+  "updatedAt": "2026-12-22T12:36:05.228Z",
   "store": {
     "name": "BigwaveStore",
     "url": "https://bigwavestore.com/",
@@ -13,15 +13,15 @@
   },
   "theme": {
     "primaryColor": "#111111",
-    "secondaryColor": "#0284C7",
-    "accentColor": "#E63946",
+    "secondaryColor": "#2563EB",
+    "accentColor": "#E53935",
     "backgroundColor": "#FFFFFF",
     "cardColor": "#F5F5F5",
-    "buttonColor": "#111111",
+    "buttonColor": "#E53935",
     "textColor": "#111111",
     "priceColor": "#111111",
-    "promoPriceColor": "#E63946",
-    "badgeColor": "#E63946",
+    "promoPriceColor": "#E53935",
+    "badgeColor": "#E53935",
     "topBarColor": "#FFFFFF",
     "navigationColor": "#FFFFFF",
     "mode": "light",
@@ -33,7 +33,7 @@
     "imageAspectRatio": "3:4",
     "showPromoBadge": true,
     "typographyStyle": "bigwave",
-    "presetName": "Bigwave Original"
+    "presetName": "Saldos"
   },
   "sections": [
     {

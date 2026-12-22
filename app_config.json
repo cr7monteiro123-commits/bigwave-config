@@ -1,13 +1,10 @@
 {
   "schemaVersion": 1,
-  "configVersion": 18,
-  "updatedAt": "2026-12-22T18:24:38.097Z",
+  "configVersion": 19,
+  "updatedAt": "2026-12-22T19:05:02.462Z",
   "updateRequired": false,
   "updateSummary": [
-    "Aviso atualizado",
-    "Home: Marcas em destaque alteradas",
-    "Marcas: 7 novas marcas criadas",
-    "Categorias: 8 novas categorias criadas"
+    "Banner removido"
   ],
   "store": {
     "name": "BigwaveStore",
@@ -11416,69 +11413,17 @@
       "path": "natacao"
     }
   ],
-  "banners": [
-    {
-      "id": "banner_default_1",
-      "title": "NEW SEASON",
-      "subtitle": "Coleções reais da Bigwave Store",
-      "imageUrl": "https://bigwavestore.com/image/cache/catalog/Banners/barbour%2012.11.2026-1903x600.jpg",
-      "targetUrl": "https://bigwavestore.com/",
-      "buttonText": "Ver loja",
-      "startAt": "",
-      "endAt": "",
-      "enabled": true,
-      "order": 1
-    },
-    {
-      "id": "banner_default_2",
-      "title": "BIGWAVE - STYLE & ATTITUDE",
-      "subtitle": "",
-      "imageUrl": "https://bigwavestore.com/image/catalog/Banners/CARHARTT-1.png",
-      "targetUrl": "https://bigwavestore.com/",
-      "buttonText": "Ver loja",
-      "startAt": "",
-      "endAt": "",
-      "enabled": true,
-      "order": 2
-    },
-    {
-      "id": "banner_default_3",
-      "title": "DISCOVER OUR BRANDS",
-      "subtitle": "",
-      "imageUrl": "https://bigwavestore.com/image/catalog/Banners/GANT.png",
-      "targetUrl": "https://bigwavestore.com/",
-      "buttonText": "Ver marcas",
-      "startAt": "",
-      "endAt": "",
-      "enabled": true,
-      "order": 3
-    },
-    {
-      "id": "banner_default_4",
-      "title": "SURF. STREETWEAR. LIFESTYLE",
-      "subtitle": "",
-      "imageUrl": "https://bigwavestore.com/image/catalog/Banners/TENAZ.png",
-      "targetUrl": "https://bigwavestore.com/",
-      "buttonText": "Explorar",
-      "startAt": "",
-      "endAt": "",
-      "enabled": true,
-      "order": 4
-    },
-    {
-      "id": "banner_default_5",
-      "title": "NEW ARRIVALS",
-      "subtitle": "",
-      "imageUrl": "https://bigwavestore.com/image/catalog/Banners/NEW%20BALANCE.png",
-      "targetUrl": "https://bigwavestore.com/",
-      "buttonText": "Ver novidades",
-      "startAt": "",
-      "endAt": "",
-      "enabled": true,
-      "order": 5
-    }
-  ],
+  "banners": [],
   "announcements": [],
+  "noticeBar": {
+    "enabled": false,
+    "text": ""
+  },
+  "communityLinks": {
+    "instagram": "instagram.com/bigwave_store/",
+    "facebook": "facebook.com/bigwavestore/",
+    "website": "https://bigwavestore.com"
+  },
   "settings": {
     "notificationCampaignsEnabled": true
   }

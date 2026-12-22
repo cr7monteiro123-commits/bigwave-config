@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "configVersion": 11,
-  "updatedAt": "2026-12-22T14:37:13.141Z",
+  "configVersion": 12,
+  "updatedAt": "2026-12-22T14:39:42.680Z",
   "updateRequired": false,
   "updateSummary": [
-    "Configuração atualizada"
+    "Banner adicionado"
   ],
   "store": {
     "name": "BigwaveStore",
@@ -11231,7 +11231,20 @@
       "updatedAt": ""
     }
   ],
-  "banners": [],
+  "banners": [
+    {
+      "id": "banner_1797950282893",
+      "title": "y",
+      "subtitle": "",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL0mURUTsLjxw1p_duGvE5WreaUFtgoHvZSx53IGaDJnuRjmw5qDip2GmfapL2D1CuTRQLJHFgrnWs4K5YI9z8vSZruHYp5r6jaGImwKaO&s=10",
+      "targetUrl": "",
+      "buttonText": "",
+      "startAt": "",
+      "endAt": "",
+      "enabled": true,
+      "order": 0
+    }
+  ],
   "announcements": [],
   "settings": {
     "notificationCampaignsEnabled": true

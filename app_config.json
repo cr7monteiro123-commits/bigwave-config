@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "configVersion": 7,
-  "updatedAt": "2026-12-22T12:27:37.860Z",
+  "configVersion": 8,
+  "updatedAt": "2026-12-22T12:27:51.471Z",
   "store": {
     "name": "BigwaveStore",
     "url": "https://bigwavestore.com/",
@@ -12,28 +12,28 @@
     "maintenanceMode": false
   },
   "theme": {
-    "primaryColor": "#111111",
-    "secondaryColor": "#0284C7",
-    "accentColor": "#E63946",
-    "backgroundColor": "#FFFFFF",
-    "cardColor": "#F5F5F5",
-    "buttonColor": "#111111",
-    "textColor": "#111111",
-    "priceColor": "#111111",
-    "promoPriceColor": "#E63946",
-    "badgeColor": "#E63946",
-    "topBarColor": "#FFFFFF",
-    "navigationColor": "#FFFFFF",
-    "mode": "light",
+    "primaryColor": "#000000",
+    "secondaryColor": "#F59E0B",
+    "accentColor": "#E53935",
+    "backgroundColor": "#0B0B0D",
+    "cardColor": "#1B1B20",
+    "buttonColor": "#E53935",
+    "textColor": "#FFFFFF",
+    "priceColor": "#FFFFFF",
+    "promoPriceColor": "#FF6B6B",
+    "badgeColor": "#E53935",
+    "topBarColor": "#000000",
+    "navigationColor": "#121215",
+    "mode": "dark",
     "cornerRadiusDp": 14,
     "cardShadow": false,
-    "cardBorder": true,
+    "cardBorder": false,
     "cardSpacingDp": 12,
     "imageHeightDp": 210,
     "imageAspectRatio": "3:4",
     "showPromoBadge": true,
     "typographyStyle": "bigwave",
-    "presetName": "Bigwave Original"
+    "presetName": "Black Friday"
   },
   "sections": [
     {

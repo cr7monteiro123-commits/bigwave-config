@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "configVersion": 5,
-  "updatedAt": "2026-12-22T12:26:50.143Z",
+  "configVersion": 6,
+  "updatedAt": "2026-12-22T12:27:10.613Z",
   "store": {
     "name": "BigwaveStore",
     "url": "https://bigwavestore.com/",

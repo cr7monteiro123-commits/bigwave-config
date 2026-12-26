@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "configVersion": 3,
-  "updatedAt": "2026-12-26T12:15:30.575Z",
-  "forceUpdate": false,
-  "updateRequired": false,
+  "configVersion": 4,
+  "updatedAt": "2026-12-26T12:15:36.597Z",
+  "forceUpdate": true,
+  "updateRequired": true,
   "updateSummary": [
     "ConfiguraÇõÇœo atualizada"
   ],

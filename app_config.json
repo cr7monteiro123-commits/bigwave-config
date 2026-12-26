@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "configVersion": 4,
-  "updatedAt": "2026-12-26T12:15:36.597Z",
-  "forceUpdate": true,
-  "updateRequired": true,
+  "configVersion": 5,
+  "updatedAt": "2026-12-26T12:34:43.711Z",
+  "forceUpdate": false,
+  "updateRequired": false,
   "updateSummary": [
     "ConfiguraÇõÇœo atualizada"
   ],
@@ -366,7 +366,82 @@
   ],
   "homeCanvas": {
     "rowGapDp": 12,
-    "widgets": []
+    "widgets": [
+      {
+        "id": "w_4d44ec74",
+        "type": "banner",
+        "order": 0,
+        "widthPercent": 100,
+        "heightDp": 299,
+        "cornerRadiusDp": 18,
+        "paddingDp": 0,
+        "visible": true,
+        "locked": false,
+        "zIndex": 0,
+        "title": "",
+        "subtitle": "",
+        "text": "",
+        "imageUrl": "",
+        "placeholder": "Pesquisar na Bigwave...",
+        "websiteUrl": "https://bigwavestore.com",
+        "showGlobe": true,
+        "showIndicators": true,
+        "autoScroll": true,
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#111111",
+        "brandStyle": "rounded_square",
+        "brandIds": [],
+        "productIds": [],
+        "layoutMode": "grid_2_col",
+        "maxItems": 8,
+        "bannerIds": [],
+        "action": {
+          "type": "none",
+          "value": ""
+        },
+        "contentScale": "crop",
+        "instagramUrl": "https://www.instagram.com/bigwave.store/",
+        "facebookUrl": "https://www.facebook.com/Bigwavesurfshop",
+        "communityWebsiteUrl": "https://bigwavestore.com"
+      },
+      {
+        "id": "w_c08c69c0",
+        "type": "brands_row",
+        "order": 1,
+        "widthPercent": 100,
+        "heightDp": 104,
+        "cornerRadiusDp": 18,
+        "paddingDp": 0,
+        "visible": true,
+        "locked": false,
+        "zIndex": 0,
+        "title": "",
+        "subtitle": "",
+        "text": "",
+        "imageUrl": "",
+        "placeholder": "Pesquisar na Bigwave...",
+        "websiteUrl": "https://bigwavestore.com",
+        "showGlobe": true,
+        "showIndicators": true,
+        "autoScroll": true,
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#111111",
+        "brandStyle": "rounded_square",
+        "brandIds": [],
+        "productIds": [],
+        "layoutMode": "grid_2_col",
+        "maxItems": 8,
+        "bannerIds": [],
+        "action": {
+          "type": "none",
+          "value": ""
+        },
+        "contentScale": "crop",
+        "instagramUrl": "https://www.instagram.com/bigwave.store/",
+        "facebookUrl": "https://www.facebook.com/Bigwavesurfshop",
+        "communityWebsiteUrl": "https://bigwavestore.com"
+      }
+    ]
   },
   "noticeBar": {
     "enabled": false,
